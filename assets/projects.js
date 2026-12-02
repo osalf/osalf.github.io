@@ -112,13 +112,13 @@ var PROJECTS = [
     tagsSuffix: "project",
     banner: ["https://osalf.github.io/f/chrome_572_2021-09-21.webp", "https://osalf.github.io/f/chrome_573_2021-09-21.webp", "https://osalf.github.io/f/chrome_849201_2022-07-07_14-01-12.webp", "https://osalf.github.io/f/chrome_574_2021-09-21.webp"],
     years: "Apr 2021 - Jan 2022",
-    desc: "**Hidden Ball** is a MLB archive | 1980 - today\nIt checks/pulls data every 100s (3s if a game is live) to keep things up to date.{br}**It was primarily built to test an ETL workflow/fan project.**{br}{gray}Total runs since 2022 season: {checks}{/gray}",
+    desc: "**Hidden Ball** is a MLB archive | 1980 - today\nIt checks/pulls data every 100s (3s if a game is live) to keep things up to date.{br}**Was built to test an ETL workflow/fan project.**{br}{gray}Total runs since 2022 season: {checks}{/gray}",
     visit: "https://hiddenball.pages.dev/",
     blueprints: "https://osalf.github.io/f/728829.html"
   },
   {
     title: "Pluk",
-    titlePrefix: "GPL-3.0 licensed",
+    titlePrefix: "GPL-3.0",
     sourceBlue: true,
     downloadBlue: true,
     version: "1.13.0",
@@ -126,7 +126,7 @@ var PROJECTS = [
     banner: ["https://osalf.github.io/f/Screenshot%20(945)%202021-11-13.webp"],
     video: "https://osalf.github.io/f/2021-11-13%2019-12-00.mkv",
     years: "Late 2021",
-    desc: "**Pluk is a Linux tray program that grabs text from anywhere on your screen**. every text is saved to a local [[SQLite]] history, sorted by time/date for each entry.\nThe default shortcut text capture is **Ctrl+Shift+P**, which can be changed in Pluk's settings.\nOn GNOME, Pluk registers the shortcut with the desktop itself, so capture works even when the tray app is closed.",
+    desc: "**Pluk is a Linux program that grabs text on your screen**. every text is saved to a local [[SQLite]] history, sorted by time/date for each entry.\nThe default shortcut text capture is **Ctrl+Shift+P**, which can be changed in Pluk's settings.\nOn GNOME, Pluk shortcut gets registered with the desktop itself, so capture still works when it's closed.",
     availableOn: ["debian", "redhat"],
     distroList: [
       { key: "debian", items: ["Ubuntu", "Linux Mint"] },
