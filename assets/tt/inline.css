@@ -16,6 +16,7 @@ body.custom-background { background-color: #dcf2ed; }
 .primary-menu button.desktop-menu-toggle { background: none; border: 0; padding: 0; margin: 0; color: #ee9fb4; font: inherit; letter-spacing: inherit; line-height: 1.2; cursor: pointer; border-radius: 0; text-transform: none; }
 .primary-menu button.desktop-menu-toggle:hover, .primary-menu button.desktop-menu-toggle:focus { text-decoration: underline; }
 .menu-modal .mobile-menu { display: block; }
+.modal-menu li.menu-indent a { padding-left: 5rem; }
 @media (min-width: 1000px) {
 	.modal-menu { left: 0; width: 100%; }
 	.modal-menu .pinned-item { display: none; }
