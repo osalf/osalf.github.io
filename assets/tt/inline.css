@@ -13,11 +13,10 @@ h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-backg
 body.custom-background { background-color: #dcf2ed; }
 
 /* Menu: "/in progress" sits under "/projects", indented so it reads as attached to it */
-.primary-menu li.has-sub > a.menu-sub { position: absolute; top: 100%; left: 0; padding-left: 1.6rem; margin-top: 0.4rem; white-space: nowrap; }
+.primary-menu li.has-sub > a.menu-sub { margin: 0.4rem -6rem 0 1.6rem; white-space: nowrap; }
 .primary-menu li.has-sub > a[aria-current="page"] { text-decoration: underline; }
 .primary-menu li.has-sub > a[aria-current="page"]:hover,
 .primary-menu li.has-sub > a[aria-current="page"]:focus { text-decoration: none; }
 .modal-menu li.has-sub-next a { padding-bottom: 0.8rem; }
 .modal-menu li.menu-sub-item { border-top-width: 0; }
 .modal-menu li.menu-sub-item a { padding-top: 0; padding-left: 5rem; }
-.footer-menu li.menu-sub-item { margin-left: 1.6rem; }
